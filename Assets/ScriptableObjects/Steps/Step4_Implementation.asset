@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: efb4bdf98916e10419e78c64281f1b0a, type: 3}
   m_Name: Step4_Implementation
   m_EditorClassIdentifier: Assembly-CSharp::StepData
-  title: Implementation
+  title: 4. Implementation
   description: The team decides what to build, the budget, and the schedule.
   narration: {fileID: 0}
   animationTrigger: Implementation

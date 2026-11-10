@@ -34,7 +34,7 @@ public class ARLessonPlacer : MonoBehaviour
         if (Application.isEditor)
         {
             Transform c = arCamera.transform;
-            Spawn(c.position + c.forward * 0.9f + Vector3.down * 0.3f, Quaternion.identity);
+            Spawn(c.position + c.forward * 1.3f + Vector3.down * 0.05f, Quaternion.identity);
         }
     }
 
