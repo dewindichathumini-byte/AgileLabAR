@@ -1334,7 +1334,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1876547150}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
         m_MethodName: OpenQuiz
         m_Mode: 3
@@ -2148,7 +2148,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1876547150}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
         m_MethodName: OpenQuiz
         m_Mode: 3
@@ -2551,10 +2551,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1876547150}
-        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
-        m_MethodName: CloseOnboarding
-        m_Mode: 1
+      - m_Target: {fileID: 475466133}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -3343,10 +3343,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1876547148}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7142dfc0a24da094ba205a4493753fee, type: 3}
+  m_Script: {fileID: 11500000, guid: 963b8c8dcd101544ea32930e8acb787d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuController
-  catalog: {fileID: 11400000, guid: e77fed35b59ef984aa19163945298579, type: 2}
+  catalog: {fileID: 11400000, guid: add9117a859cfbf4f8b158e2e7ed0858, type: 2}
   progressText: {fileID: 727641999}
   onboardingPanel: {fileID: 475466133}
 --- !u!1 &2005616171
@@ -3565,7 +3565,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1876547150}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
         m_MethodName: OpenQuiz
         m_Mode: 3

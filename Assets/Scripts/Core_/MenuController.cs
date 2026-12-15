@@ -10,10 +10,6 @@ public class MenuController : MonoBehaviour
 
     static bool warningShown;
 
-    // Resets the flag every time the app (or Editor Play mode) starts
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void ResetStatics() { warningShown = false; }
-
     void Start()
     {
         if (onboardingPanel != null)
